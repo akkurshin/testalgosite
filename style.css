@@ -1,0 +1,37 @@
+.main-container {
+    border: 2px solid salmon;
+    border-radius: 20px;
+    display: flex;
+    height: 50vh;
+    width: 80%;
+    margin: 5% 10%;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.card {
+    border: 2px solid maroon;
+    border-radius: 20px;
+    height: 40%;
+    width: 20%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: salmon;
+    opacity: 0.7;
+    transition: all 0.7s ease;
+    box-shadow: 5px 5px 15px rgba(0,0,0,0.3);
+}
+
+.card.active {
+    border: 2px solid maroon;
+    border-radius: 20px;
+    height: 60%;
+    width: 25%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: salmon;
+    opacity: 1;
+    transition: all 0.7s ease;
+}
